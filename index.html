@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ABU BAKAR ONLY BOSS - SLEEK LOOK</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+        
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; font-family: 'Segoe UI', sans-serif; }
+        
+        /* এখানে আপনার দেওয়া নতুন সাইটের লিংক ফ্রেম হিসেবে কাজ করবে */
+        iframe { 
+            width: 100%; 
+            height: 100%; 
+            border: none; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            z-index: 1; 
+        }
+
+        #hack-container {
+            position: fixed; top: 100px; left: 50%; transform: translateX(-50%); 
+            width: 260px; 
+            background: rgba(25, 25, 25, 0.98);
+            border: 2px solid #FFD700; border-radius: 18px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.9);
+            z-index: 999999; cursor: move; touch-action: none;
+            padding: 12px; color: #fff;
+        }
+
+        .title-box {
+            border: 1.5px solid #FFD700; border-radius: 10px;
+            padding: 10px 4px; text-align: center; margin-bottom: 12px;
+            background: rgba(255, 215, 0, 0.05);
+        }
+        .title-text { font-size: 13px; font-weight: 900; color: #FFD700; text-transform: uppercase; }
+
+        .status-bar {
+            background: #000; border-radius: 15px; padding: 6px 10px;
+            display: flex; justify-content: space-between; align-items: center;
+            margin-bottom: 12px; font-size: 10px; font-weight: bold;
+            border: 1px solid #333;
+        }
+        .dot { height: 7px; width: 7px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+        .green-dot { background-color: #00FF00; box-shadow: 0 0 8px #00FF00; }
+        .red-dot { background-color: #FF0000; box-shadow: 0 0 8px #FF0000; }
+
+        .display-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 10px; margin-bottom: 12px; }
+
+        .result-box {
+            border: 2px solid #00FFFF; border-radius: 15px;
+            height: 100px; display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            background: rgba(0, 255, 255, 0.02);
+            transition: all 0.5s ease;
+            animation: glowChange 3s infinite alternate; 
+        }
+
+        @keyframes glowChange {
+            0% { border-color: #00FFFF; box-shadow: inset 0 0 10px rgba(0,255,255,0.1); }
+            50% { border-color: #00FF00; box-shadow: inset 0 0 15px rgba(0,255,0,0.1); }
+            100% { border-color: #FFD700; box-shadow: inset 0 0 10px rgba(255,215,0,0.1); }
+        }
+
+        #res-text { font-family: 'Dancing Script', cursive; font-size: 42px; font-weight: bold; }
+        .res-sub { font-size: 10px; color: #777; font-weight: bold; letter-spacing: 1px; }
+
+        .num-box {
+            border: 2px solid #FFD700; border-radius: 15px;
+            display: flex; flex-direction: column; justify-content: center;
+            align-items: center; gap: 10px;
+        }
+        .circle {
+            width: 30px; height: 30px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; font-size: 16px; border: 2px solid;
+        }
+
+        .tg-btn {
+            background: #111; border-radius: 10px; padding: 10px;
+            text-align: center; color: #fff; text-decoration: none;
+            font-size: 12px; font-weight: 800; display: block;
+            border: 1px solid #444;
+        }
+
+        #login-ui { padding: 20px 5px; text-align: center; }
+        input { width: 85%; padding: 12px; background: #000; border: 2px solid #FFD700; color: #FFD700; border-radius: 10px; margin-bottom: 15px; text-align: center; font-weight: bold; outline: none; }
+        button { width: 90%; padding: 12px; background: #FFD700; border: none; border-radius: 10px; color: #000; font-weight: 900; cursor: pointer; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+
+<iframe src="https://tkclub2.com/#/register?invitationCode=23284316858"></iframe>
+
+<div id="hack-container">
+    <div id="login-ui">
+        <div class="title-box"><div class="title-text">ACCESS KEY</div></div>
+        <input type="password" id="pass" placeholder="PASSWORD">
+        <button onclick="checkPass()">LOGIN</button>
+    </div>
+
+    <div id="hack-ui" style="display: none;">
+        <div class="title-box">
+            <div class="title-text">ABU BAKAR ONLY BOSS ORIGINAL AI HACK</div>
+        </div>
+
+        <div class="status-bar">
+            <span><span class="dot green-dot"></span>P: <span id="p-num">...</span></span>
+            <span>NEXT: <span id="timer" style="color: #FFD700;">--s</span> <span class="dot red-dot"></span></span>
+        </div>
+
+        <div class="display-grid">
+            <div class="result-box" id="glow-box">
+                <div id="res-text">Wait</div>
+                <div class="res-sub">RESULT</div>
+            </div>
+            <div class="num-box">
+                <div class="circle" id="c1" style="border-color: #00FF00; color: #00FF00;">?</div>
+                <div class="circle" id="c2" style="border-color: #FF3131; color: #FF3131;">?</div>
+            </div>
+        </div>
+
+        <a href="https://t.me/official_channel_20_TEAM" target="_blank" class="tg-btn">
+            JOIN TG CHANNEL
+        </a>
+    </div>
+</div>
+
+<script>
+    var box = document.getElementById("hack-container");
+    var active = false, currentX = 0, currentY = 0, initialX, initialY, xOffset = 0, yOffset = 0;
+    
+    box.addEventListener("touchstart", (e) => {
+        if(e.target.tagName !== 'INPUT' && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'A') {
+            initialX = e.touches[0].clientX - xOffset;
+            initialY = e.touches[0].clientY - yOffset;
+            active = true;
+        }
+    });
+    box.addEventListener("touchmove", (e) => {
+        if (active) {
+            e.preventDefault();
+            currentX = e.touches[0].clientX - initialX;
+            currentY = e.touches[0].clientY - initialY;
+            xOffset = currentX; yOffset = currentY;
+            box.style.transform = "translate3d(" + currentX + "px, " + currentY + "px, 0)";
+        }
+    });
+    box.addEventListener("touchend", () => { active = false; });
+
+    function checkPass() {
+        if(document.getElementById("pass").value === "jamil20x512") {
+            document.getElementById("login-ui").style.display = "none";
+            document.getElementById("hack-ui").style.display = "block";
+            runEngine();
+        } else { alert("WRONG PASSWORD!"); }
+    }
+
+    function runEngine() {
+        setInterval(() => {
+            let now = new Date();
+            let sec = now.getSeconds();
+            let rem = 30 - (sec % 30);
+            document.getElementById("timer").innerText = rem + "s";
+
+            let pDate = now.getFullYear() + ("0" + (now.getMonth() + 1)).slice(-2) + ("0" + now.getDate()).slice(-2);
+            let totalInt = Math.floor(((now.getHours() * 3600) + (now.getMinutes() * 60) + sec) / 30);
+            let finalP = pDate + "1000" + (49281 + totalInt);
+            document.getElementById("p-num").innerText = finalP;
+
+            if (rem === 30 || document.getElementById("res-text").innerText === "Wait") {
+                let isBig = Math.random() > 0.5;
+                let res = document.getElementById("res-text");
+                res.innerText = isBig ? "Big" : "Small"; 
+                res.style.color = isBig ? "#00FFFF" : "#FF3131";
+                res.style.textShadow = isBig ? "0 0 15px #00FFFF" : "0 0 15px #FF3131";
+                
+                document.getElementById("c1").innerText = isBig ? Math.floor(Math.random()*5)+5 : Math.floor(Math.random()*5);
+                document.getElementById("c2").innerText = isBig ? Math.floor(Math.random()*5)+5 : Math.floor(Math.random()*5);
+            }
+        }, 1000);
+    }
+</script>
+</body>
+</html>
